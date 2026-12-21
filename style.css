@@ -1830,3 +1830,30 @@ img, video, svg { max-width: 100%; }
   .vfeature-video { width: min(280px, 100%); margin: 0 auto; }
   .vfeature-quote { font-size: 22px; }
 }
+
+/* 12/21: students' scholarship total, right under the hero */
+.million-section { padding: clamp(56px, 8vw, 96px) 0 clamp(40px, 6vw, 64px); background: var(--paper-2); border-bottom: 1px solid var(--hair); }
+.million-section .section-label { color: var(--gold-deep); text-align: center; }
+.mil-n {
+  margin-top: 18px; text-align: center;
+  font-family: var(--font-display); font-weight: 700; line-height: 1;
+  font-size: clamp(56px, 11vw, 128px); color: var(--ink);
+  font-variant-numeric: tabular-nums; letter-spacing: -0.01em;
+}
+.mil-n.has-counted { color: var(--gold-deep); }
+.million-section .mil-h { text-align: center; margin: 22px auto 0; max-width: 22ch; }
+.million-section .mil-h em { color: var(--gold-deep); }
+.mil-sub { margin: 20px auto 0; max-width: 60ch; text-align: center; font-size: 17px; line-height: 1.75; color: var(--ink-2); }
+.mil-fine { margin: 10px auto 0; max-width: 60ch; text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-4); }
+.mil-swipe { display: none; }
+.mil-gallery { columns: 3; column-gap: 22px; margin-top: 44px; }
+.mil-gallery .qcard { margin: 0 0 22px; }
+@media (max-width: 1024px) { .mil-gallery { columns: 2; } }
+@media (max-width: 768px) {
+  .mil-swipe { display: block; margin-top: 26px; text-align: center; font-size: 11px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold-deep); }
+  .mil-gallery { columns: auto; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 16px -20px 0; padding: 4px 20px 18px; -webkit-overflow-scrolling: touch; }
+  .mil-gallery .qcard { flex: 0 0 84%; scroll-snap-align: center; margin: 0; }
+}
+.mil-n.is-counting, .mil-n.has-counted { display: block; transform-origin: center; }
+@media (max-width: 768px) { .million-section { overflow-x: clip; } }
+.proof-cta { text-align: center; margin-top: 30px; }
