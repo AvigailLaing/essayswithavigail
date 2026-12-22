@@ -1857,3 +1857,6 @@ img, video, svg { max-width: 100%; }
 .mil-n.is-counting, .mil-n.has-counted { display: block; transform-origin: center; }
 @media (max-width: 768px) { .million-section { overflow-x: clip; } }
 .proof-cta { text-align: center; margin-top: 30px; }
+/* 12/21: gold ring on schools under 15% acceptance */
+.school-pill.sel { border-right: none; margin-right: 14px; padding: 10px 24px; border: 1.5px solid #cfae70; border-radius: 999px; background: #fffaf0; }
+.school-pill.sel .mq-rate { color: var(--gold-deep); }
