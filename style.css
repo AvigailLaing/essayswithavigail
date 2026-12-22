@@ -1833,16 +1833,16 @@ img, video, svg { max-width: 100%; }
 
 /* 12/21: students' scholarship total, right under the hero */
 .million-section { padding: clamp(56px, 8vw, 96px) 0 clamp(40px, 6vw, 64px); background: var(--paper-2); border-bottom: 1px solid var(--hair); }
-.million-section .section-label { color: var(--gold-deep); text-align: center; }
+.million-section .section-label { color: #b08c45; text-align: center; }
 .mil-n {
   margin-top: 18px; text-align: center;
   font-family: var(--font-display); font-weight: 700; line-height: 1;
   font-size: clamp(56px, 11vw, 128px); color: var(--ink);
   font-variant-numeric: tabular-nums; letter-spacing: -0.01em;
 }
-.mil-n.has-counted { color: var(--gold-deep); }
+.mil-n.has-counted { color: #c2a05a; }
 .million-section .mil-h { text-align: center; margin: 22px auto 0; max-width: 22ch; }
-.million-section .mil-h em { color: var(--gold-deep); }
+.million-section .mil-h em { color: #b8964f; }
 .mil-sub { margin: 20px auto 0; max-width: 60ch; text-align: center; font-size: 17px; line-height: 1.75; color: var(--ink-2); }
 .mil-fine { margin: 10px auto 0; max-width: 60ch; text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-4); }
 .mil-swipe { display: none; }
