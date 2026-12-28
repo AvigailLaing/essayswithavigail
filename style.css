@@ -1860,3 +1860,20 @@ img, video, svg { max-width: 100%; }
 /* 12/21: gold ring on schools under 15% acceptance */
 .school-pill.sel { border-right: none; margin-right: 14px; padding: 10px 24px; border: 1.5px solid #cfae70; border-radius: 999px; background: #fffaf0; }
 .school-pill.sel .mq-rate { color: var(--gold-deep); }
+
+/* 12/28: phone. The school list stood still without any spacing, and the closed menu threw its shadow onto the page */
+@media (max-width: 768px) {
+  .marquee-section { background: #fff; padding: 40px 0 12px; }
+  .marquee-label { font-size: 17px; letter-spacing: 0; text-transform: none; color: var(--ink); margin-bottom: 14px; }
+  .marquee-track { display: block; width: auto; margin: 0 22px; animation: none; }
+  .marquee-track .school-pill, .marquee-track .school-pill.sel {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; row-gap: 3px; align-items: center;
+    margin: 0; padding: 14px 0; border: 0; border-top: 1px solid var(--hair); border-radius: 0; background: none; white-space: normal;
+  }
+  .marquee-track > .school-pill:nth-child(n+9) { display: none; }
+  .marquee-track .mq-school { grid-column: 1; font-size: 21px; }
+  .marquee-track .mq-schol { grid-column: 1; font-size: 16px; }
+  .marquee-track .mq-rate { grid-column: 2; grid-row: 1 / span 2; width: 118px; text-align: right; font-size: 13px; font-weight: 500; line-height: 1.35; letter-spacing: 0; text-transform: none; color: var(--ink); }
+  .nav-links { box-shadow: none; visibility: hidden; transition: transform 0.38s cubic-bezier(.2,.7,.2,1), visibility 0s 0.38s; }
+  .nav-links.is-open { box-shadow: -18px 0 48px rgba(16,16,16,0.16); visibility: visible; transition: transform 0.38s cubic-bezier(.2,.7,.2,1), visibility 0s; }
+}
